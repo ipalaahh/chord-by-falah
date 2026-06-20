@@ -1,0 +1,471 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+
+    font-family:Segoe UI,sans-serif;
+
+    background:
+    linear-gradient(
+    135deg,
+    #dbeafe,
+    #edf6ff,
+    white);
+
+    overflow:hidden;
+
+}
+
+
+/* LOGO */
+
+.logo{
+
+    position:absolute;
+
+    top:20px;
+
+    left:30px;
+
+    font-size:20px;
+
+    font-weight:bold;
+
+    color:#1565c0;
+
+    letter-spacing:3px;
+
+}
+
+
+/* CONTAINER */
+
+.container{
+
+    display:flex;
+
+    height:100vh;
+
+    padding-top:60px;
+
+}
+
+
+
+/* SIDEBAR */
+
+.sidebar{
+
+    width:320px;
+
+    background:white;
+
+    margin:20px;
+
+    border-radius:30px;
+
+    padding:25px;
+
+    overflow-y:auto;
+
+    box-shadow:
+    0 10px 30px rgba(0,0,0,.1);
+
+}
+
+
+.sidebar h2{
+
+    color:#1565c0;
+
+    margin-bottom:15px;
+
+}
+
+
+
+input,
+textarea{
+
+    width:100%;
+
+    border:none;
+
+    outline:none;
+
+    background:#eef5ff;
+
+    border-radius:20px;
+
+    padding:15px;
+
+    margin-bottom:15px;
+
+    font-size:16px;
+
+}
+
+
+textarea{
+
+    height:200px;
+
+    resize:none;
+
+}
+
+
+button{
+
+    border:none;
+
+    cursor:pointer;
+
+}
+
+
+
+/* TOMBOL SIMPAN */
+
+#saveSong{
+
+    width:100%;
+
+    background:#2196f3;
+
+    color:white;
+
+    padding:15px;
+
+    border-radius:20px;
+
+    font-size:18px;
+
+}
+
+
+
+hr{
+
+    margin:25px 0;
+
+}
+
+
+
+/* DAFTAR LAGU */
+
+.songItem{
+
+    background:#eef5ff;
+
+    padding:15px;
+
+    border-radius:20px;
+
+    margin-bottom:15px;
+
+    transition:.3s;
+
+}
+
+
+.songItem:hover{
+
+    background:#d8ebff;
+
+    transform:translateY(-3px);
+
+}
+
+
+
+.songHeader{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+}
+
+
+.songName{
+
+    cursor:pointer;
+
+    color:#1565c0;
+
+    font-weight:bold;
+
+}
+
+
+
+/* TOMBOL EDIT */
+
+.editBtn{
+
+    width:42px;
+
+    height:42px;
+
+    border-radius:50%;
+
+    background:
+    linear-gradient(
+    135deg,
+    #42a5f5,
+    #1976d2);
+
+    color:white;
+
+    font-size:18px;
+
+    margin-right:8px;
+
+    transition:.3s;
+
+}
+
+
+.editBtn:hover{
+
+    transform:translateY(-3px);
+
+}
+
+
+
+/* TOMBOL HAPUS */
+
+.deleteBtn{
+
+    width:42px;
+
+    height:42px;
+
+    border-radius:50%;
+
+    background:
+    linear-gradient(
+    135deg,
+    #ff6b6b,
+    #e53935);
+
+    color:white;
+
+    font-size:18px;
+
+    transition:.3s;
+
+}
+
+
+.deleteBtn:hover{
+
+    transform:translateY(-3px);
+
+}
+
+
+
+/* CONTENT */
+
+.content{
+
+    flex:1;
+
+    margin:20px;
+
+}
+
+
+
+/* TOP */
+
+.topBar{
+
+    display:flex;
+
+    justify-content:space-between;
+
+    align-items:center;
+
+}
+
+
+
+#songTitle{
+
+    color:#1565c0;
+
+    font-size:55px;
+
+}
+
+
+
+/* CONTROL */
+
+.control{
+
+    display:flex;
+
+    gap:20px;
+
+    align-items:center;
+
+}
+
+
+
+#toggleScroll{
+
+    background:#2196f3;
+
+    color:white;
+
+    padding:15px 25px;
+
+    border-radius:20px;
+
+}
+
+
+
+.speedContainer{
+
+    background:white;
+
+    padding:15px;
+
+    border-radius:20px;
+
+    box-shadow:
+    0 5px 15px rgba(0,0,0,.1);
+
+}
+
+
+
+/* SEARCH */
+
+.searchContainer{
+
+    display:flex;
+
+    justify-content:center;
+
+    margin-top:20px;
+
+    margin-bottom:20px;
+
+}
+
+
+#searchSong{
+
+    width:500px;
+
+    background:white;
+
+    border:none;
+
+    outline:none;
+
+    padding:18px 25px;
+
+    border-radius:30px;
+
+    font-size:18px;
+
+    box-shadow:
+    0 5px 20px rgba(0,0,0,.1);
+
+}
+
+
+
+/* AREA LIRIK */
+
+#lyricsArea{
+
+    margin-top:10px;
+
+    background:white;
+
+    border-radius:35px;
+
+    height:78vh;
+
+    padding:50px;
+
+    overflow-y:auto;
+
+    white-space:pre-wrap;
+
+    font-size:38px;
+
+    line-height:60px;
+
+    color:#222;
+
+    box-shadow:
+    0 10px 30px rgba(0,0,0,.1);
+
+}
+
+
+
+/* TOAST */
+
+#toast{
+
+    position:fixed;
+
+    top:50%;
+
+    left:50%;
+
+    transform:
+    translate(-50%,-50%)
+    scale(.8);
+
+    background:
+    rgba(33,150,243,.95);
+
+    color:white;
+
+    padding:20px 35px;
+
+    border-radius:20px;
+
+    font-size:22px;
+
+    font-weight:bold;
+
+    opacity:0;
+
+    pointer-events:none;
+
+    transition:.3s;
+
+    z-index:9999;
+
+}
+
+
+#toast.show{
+
+    opacity:1;
+
+    transform:
+    translate(-50%,-50%)
+    scale(1);
+
+}
