@@ -1,0 +1,218 @@
+<!DOCTYPE html>
+<html lang="id">
+
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+    content="width=device-width, initial-scale=1.0">
+
+    <title>Falah Songs</title>
+
+    <link rel="stylesheet"
+    href="style.css">
+
+</head>
+
+<body>
+
+
+    <!-- LOGO -->
+
+    <div class="logo">
+
+        FALAH SONGS
+
+    </div>
+
+
+
+    <div class="container">
+
+
+        <!-- SIDEBAR -->
+
+        <div class="sidebar">
+
+
+            <h2>
+
+                Input Lagu Baru
+
+            </h2>
+
+
+            <input
+
+                type="text"
+
+                id="titleInput"
+
+                placeholder="Judul Lagu">
+
+
+            <textarea
+
+                id="lyricsInput"
+
+                placeholder="Masukkan lirik lagu...">
+
+            </textarea>
+
+
+
+            <button id="saveSong">
+
+                Simpan Lagu
+
+            </button>
+
+
+
+            <hr>
+
+
+
+            <h2>
+
+                Daftar Lagu
+
+            </h2>
+
+
+
+            <div id="songList">
+
+            </div>
+
+
+        </div>
+
+
+
+
+
+        <!-- CONTENT -->
+
+        <div class="content">
+
+
+
+            <!-- TOP -->
+
+            <div class="topBar">
+
+
+                <h1 id="songTitle">
+
+                    Pilih Lagu
+
+                </h1>
+
+
+
+                <div class="control">
+
+
+                    <button id="toggleScroll">
+
+                        Auto Scroll OFF
+
+                    </button>
+
+
+
+                    <div class="speedContainer">
+
+                        Speed :
+
+                        <span id="speedValue">
+
+                            1.0x
+
+                        </span>
+
+                        <br>
+
+                        <input
+
+                            type="range"
+
+                            id="speedSlider"
+
+                            min="0.1"
+
+                            max="2"
+
+                            step="0.1"
+
+                            value="1">
+
+                    </div>
+
+
+                </div>
+
+
+            </div>
+
+
+
+
+
+            <!-- SEARCH -->
+
+            <div class="searchContainer">
+
+                <input
+
+                    type="text"
+
+                    id="searchSong"
+
+                    placeholder="🔍 Cari judul lagu...">
+
+            </div>
+
+
+
+
+
+            <!-- LYRICS -->
+
+            <div id="lyricsArea">
+
+                Pilih lagu terlebih dahulu
+
+            </div>
+
+
+
+        </div>
+
+
+
+    </div>
+
+
+
+
+
+    <!-- TOAST NOTIFICATION -->
+
+    <div id="toast">
+
+        Berhasil
+
+    </div>
+
+
+
+
+    <script src="script.js"></script>
+
+</body>
+
+</html>
+
